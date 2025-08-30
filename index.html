@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Digital portfolio </title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Game Developer Portfolio</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            margin: 0;
+
+            background-color: #0d0d0d;
+
+            color: #fff;
+
+        }
+
+        header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 20px;
+
+            background-color: #111;
+
+        }
+
+        header img {
+
+            border-radius: 50%;
+
+            width: 60px;
+
+            height: 60px;
+
+            object-fit: cover;
+
+        }
+
+        nav a {
+
+            margin-left: 20px;
+
+            color: #fff;
+
+            text-decoration: none;
+
+        }
+
+        nav a:hover {
+
+            color: #f39c12;
+
+        }
+
+        .hero {
+
+            text-align: center;
+
+            padding: 100px 20px;
+
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('your-hero-image.jpg') center/cover no-repeat;
+
+        }
+
+        .hero h1 {
+
+            font-size: 3rem;
+
+            margin-bottom: 20px;
+
+        }
+
+        .section {
+
+            padding: 60px 20px;
+
+            max-width: 1000px;
+
+            margin: auto;
+
+        }
+
+        h2 {
+
+            color: #f39c12;
+
+            margin-bottom: 20px;
+
+            text-align: center;
+
+        }
+
+        .projects, .skills, .testimonials {
+
+            display: grid;
+
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+            gap: 20px;
+
+        }
+
+        .card {
+
+            background-color: #1a1a1a;
+
+            padding: 20px;
+
+            border-radius: 10px;
+
+        }
+
+        .card img {
+
+            width: 100%;
+
+            border-radius: 8px;
+
+        }
+
+        footer {
+
+            text-align: center;
+
+            padding: 20px;
+
+            background-color: #111;
+
+        }
+
+        .contact form {
+
+            display: grid;
+
+            gap: 10px;
+
+        }
+
+        input, textarea, button {
+
+            padding: 10px;
+
+            border: none;
+
+            border-radius: 5px;
+
+        }
+
+        button {
+
+            background-color: #f39c12;
+
+            color: #fff;
+
+            cursor: pointer;
+
+        }
+
+        button:hover {
+
+            background-color: #d9820f;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header Section -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="/storage/emulated/0/Snapchat/Snapchat-1597262629.jpg" alt="digital portfolio">
+
+        </div>
+
+        <nav>
+
+            <a href="#hero">Home</a>
+
+            <a href="#about">About</a>
+
+            <a href="#projects">Projects</a>
+
+            <a href="#skills">Skills</a>
+
+            <a href="#testimonials">Testimonials</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="hero">
+
+        <h1>Hi, I'm [JAYASRI S]</h1>
+
+        <p>Game Developer | Designer | Storyteller</p>
+
+    </section>
+
+    <!-- About Me Section -->
+
+    <section class="section" id="about">
+
+        <h2>About Me</h2>
+
+        <p>Hello! I'm a passionate game developer with experience in creating immersive and engaging worlds. My expertise includes game design, programming, and storytelling to bring ideas to life.</p>
+
+    </section>
+
+    <!-- Featured Projects Section -->
+
+    <section class="section" id="projects">
+
+        <h2>Featured Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+
+                <img src="/storage/emulated/0/DCIM/Screenshots/IMG_20250818_205457.jpg" alt="Project 1">
+
+                <h3>Project Title [pixel pioneers]</h3>
+
+                <p>Brief description of the project...</p>
+
+            </div>
+
+            <div class="card">
+
+                <img src="/storage/emulated/0/DCIM/Screenshots/IMG_20250818_205834.jpg" alt="Project 2">
+
+                <h3>Project Title[puzzles]</h3>
+
+                <p>Brief description of the project...</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills and Tools Section -->
+
+    <section class="section" id="skills">
+
+        <h2>Skills & Tools</h2>
+
+        <div class="skills">
+
+            <div class="card">Unity</div>
+
+            <div class="card">Unreal Engine</div>
+
+            <div class="card">C#</div>
+
+            <div class="card">Blender</div>
+
+            <div class="card">Photoshop</div>
+
+        </div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+
+    <section class="section" id="testimonials">
+
+        <h2>Testimonials</h2>
+
+        <div class="testimonials">
+
+            <div class="card">
+
+                <p>"An amazing developer who brought our vision to life!"</p>
+
+                <strong>- Mrs.Aruljothi </strong>
+
+            </div>
+
+            <div class="card">
+
+                <p>"Creative, reliable, and a great team player."</p>
+
+                <strong>- Ms. Thirisha</strong>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact Me Section -->
+
+    <section class="section contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer Section -->
+
+    <footer>
+
+        <p>&copy; 2025 [JAYASRI S]. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
